@@ -1,0 +1,58 @@
+.mmm-aiq { max-width: 900px; margin: 0 auto; }
+
+.aiq-card {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  backdrop-filter: blur(4px);
+  border-radius: 16px;
+  padding: 16px 18px;
+  margin: 12px 0;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.18);
+}
+
+.aiq-card.error { border-color: #ff5656; color: #ffdede; }
+.aiq-card.dimmed { opacity: 0.8; }
+
+.aiq-sec-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.aiq-qrow {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  align-items: center;
+  margin: 8px 0;
+}
+
+.aiq-qlabel { font-size: 18px; line-height: 1.3; }
+
+.aiq-opts {
+  display: grid;
+  grid-auto-flow: column;
+  gap: 8px;
+}
+
+.aiq-opt {
+  display:flex; align-items:center; gap:6px;
+  padding: 4px 6px;
+  border-radius: 10px;
+  border: 1px dashed rgba(255,255,255,0.25);
+}
+
+.aiq-actions { text-align: right; margin-top: 10px; }
+
+.aiq-btn {
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.3);
+  background: rgba(255,255,255,0.12);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.aiq-summary-text { opacity: 0.95; margin-top: 6px; line-height: 1.35; }
+.aiq-red-title { margin-top: 10px; font-weight: 700; }
+.aiq-red-list { margin: 6px 0 0 18px; }

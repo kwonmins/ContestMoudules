@@ -1,0 +1,88 @@
+/* ===== 폰트/아이콘 ===== */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css');
+
+/* 모듈 컨테이너가 화면을 덮도록 (region 무시하고 중앙 고정) */
+.module.MMM-DailyDiary { width: 100vw !important; }
+.module.MMM-DailyDiary .module-content { overflow: visible !important; }
+
+/* 뷰포트 기준 완전 중앙 + 세로 스택 */
+.mmm-diary {
+  position: fixed !important;
+  inset: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  align-items: center !important;
+  text-align: center !important;
+  z-index: 999 !important;
+
+  font-family: 'Noto Sans KR','Nanum Gothic',system-ui,Arial,sans-serif;
+  color: #fff;
+  gap: 18px;
+}
+
+/* 안내/상태 문구 */
+.mmm-diary .hint   { font-size: 22px; opacity: .85; }
+.mmm-diary .status { font-size: 28px; margin-top: 6px; }
+
+/* ===== 마이크 버튼 ===== */
+.mmm-diary .mic {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all .25s ease;
+  box-shadow: 0 0 20px rgba(79,195,247,.55);
+
+  /* 🔥 마이크 위치만 조정 */
+  margin-top: 60px;              /* Y축 이동 (위/아래) */
+  transform: translateX(140px);   /* X축 이동 (왼/오른쪽) */
+}
+
+.mmm-diary .mic i { font-size: 70px; }
+
+/* 상태별 색상 */
+.mmm-diary .mic.idle {
+  background: radial-gradient(circle, rgba(79,195,247,.3), rgba(0,0,0,.5));
+  border: 2px solid rgba(79,195,247,.65);
+  color: #e3f2fd;
+}
+.mmm-diary .mic.recording {
+  background: radial-gradient(circle, rgba(255,82,82,.45), rgba(0,0,0,.5));
+  border: 2px solid rgba(255,82,82,.75);
+  box-shadow: 0 0 30px rgba(255,82,82,.7);
+  animation: micPulseRed 1.2s infinite;
+  color: #fff;
+}
+.mmm-diary .mic.processing {
+  background: radial-gradient(circle, rgba(255,145,0,.40), rgba(0,0,0,.5));
+  border: 2px solid rgba(255,145,0,.70);
+  box-shadow: 0 0 30px rgba(255,145,0,.60);
+  animation: micPulseAmber 1.6s infinite;
+  color: #fff3e0;
+}
+
+/* 디버그 로그(선택) */
+.mmm-diary pre.log {
+  position: fixed;
+  left: 24px;
+  right: 24px;
+  bottom: 24px;
+  max-height: 32vh;
+  overflow: auto;
+  background: rgba(255,255,255,.06);
+  border-radius: 14px;
+  padding: 10px 14px;
+  font-size: 14px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  word-break: break-word;
+  color: #cfe8ff;
+}
+
+/* 애니메이션 */
+@keyframes micPulseRed   { 0%,100% { transform: scale(1) } 50% { transform: scale(1.08) } }
+@keyframes micPulseAmber { 0%,100% { transform: scale(1) } 50% { transform: scale(1.05) } }

@@ -1,0 +1,36 @@
+/* 기존 디자인 유지 + 업데이트 지터 최소화 */
+.ac-wrap { width:100%; max-width:980px; margin:0 auto; text-align:center; color:#eaeaea; }
+.ac-title { font-size:22px; font-weight:700; margin-bottom:6px; color:#fff; }
+
+.ac-status { position:relative; height:10px; background:rgba(255,255,255,0.12); border-radius:999px; overflow:hidden; margin:6px auto 12px; max-width:560px; }
+.ac-status-fill { height:100%; width:0%; background:linear-gradient(90deg,#3dc7ff,#5cff9a); transition:width 100ms linear; }
+.ac-status-text { position:absolute; top:-22px; right:0; font-size:12px; color:#bfc4cc; }
+
+.ac-info { margin:2px 0 10px; color:#cfd6e3; font-size:14px; }
+.ac-info-title { font-weight:700; margin-bottom:2px; color:#ffffff; }
+.ac-info-sub b { color:#ffec8a; }
+
+.ac-anim { margin:8px 0 6px; }
+.ac-anim img { max-width:220px; max-height:140px; border-radius:14px; box-shadow:0 6px 24px rgba(0,0,0,0.3); }
+
+.ac-timer-wrap { margin:8px auto 10px; max-width:560px; }
+.ac-timer-track { height:12px; background:rgba(255,255,255,0.12); border-radius:999px; overflow:hidden; }
+.ac-timer-fill { height:100%; width:0%; background:linear-gradient(90deg,#ff8a5c,#ffd45c); transition:width 80ms linear; }
+.ac-timer-text { margin-top:4px; font-size:13px; color:#f6f7fb; }
+
+.ac-row { display:flex; align-items:stretch; justify-content:center; gap:12px; margin-top:10px; flex-wrap:nowrap; }
+.ac-card { display:flex; align-items:center; gap:10px; padding:10px 12px; border-radius:16px; background:rgba(0,0,0,0.35); min-width:220px; }
+.ac-card.focus { background:rgba(42,85,255,0.22); }
+.ac-card.dim { opacity:0.65; }
+
+.ac-icon { width:36px; height:36px; object-fit:contain; filter:drop-shadow(0 2px 8px rgba(0,0,0,0.3)); }
+.ac-text { text-align:left; }
+.ac-label { font-size:14px; color:#e9eef7; margin-bottom:2px; }
+.ac-count { font-weight:900; font-size:22px; color:#ffffff; }
+
+@media (max-width: 720px) {
+  .ac-row { gap:8px; }
+  .ac-card { min-width:180px; padding:8px 10px; }
+  .ac-icon { width:30px; height:30px; }
+  .ac-count { font-size:18px; }
+}

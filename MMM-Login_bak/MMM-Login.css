@@ -1,0 +1,32 @@
+/* Place in: MagicMirror/modules/MMM-Login/MMM-Login.css */
+/* 폼 스타일만 최소로 — 오버레이/검정 배경은 JS 인라인 스타일로 처리됨 */
+.mmm-login-wrapper { /* 모듈 자체는 패널을 body에 붙이므로 비워둠 */ }
+
+.mmm-login-input {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 16px;
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 10px;
+  background: rgba(255,255,255,.08);
+  color: #fff;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.mmm-login-input::placeholder {
+  color: rgba(255,255,255,.6);
+}
+
+.mmm-login-btn {
+  width: 100%;
+  padding: 11px 12px;
+  font-size: 16px;
+  border: 0;
+  border-radius: 10px;
+  background: #3579ff;
+  color: #fff;
+  cursor: pointer;
+}
+
+.mmm-login-btn:active { transform: translateY(1px); }
